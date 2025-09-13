@@ -122,11 +122,6 @@ Visual prediction data into Power BI
   <img src="https://github.com/user-attachments/assets/ca6cd96a-f78f-4ed1-9c2a-e40ccded972a" alt="mô tả" width="800">
 </div>
 
-* 🔗 **Live Power BI Dashboard**: [View Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYjM1MTk0NzUtNzdlNS00MDIwLTlkNTAtNWE1NjY4MDcxYmU5IiwidCI6IjA0NjRjNWRlLTQzNmItNDJjMi05NzQ4LTc0NTZmNWQzYTU2NCIsImMiOjEwfQ%3D%3D)
-# V. Project Resources
-
-* 📘 **Jupyter Notebook**:
-  [View full notebook here](https://github.com/cuongdaoo/Analyze-and-predict-customer-churn-rate-with-Power-BI-and-Random-Forest/blob/main/Churn_Analyst.ipynb)
-
-* 📑 **Detailed Analysis Report**:
-  [Access the full report here](https://github.com/cuongdaoo/Analyze-and-predict-customer-churn-rate-with-Power-BI-and-Random-Forest/blob/main/Analysis.md)
+## Closing Note
+My main objective in building this project was to extend my skills in data analysis, forecasting, and problem-solving by working on real-world business challenges. Through this project, I aimed to not only strengthen my technical expertise in Python, R, and SQL but also to create a system that can deliver meaningful insights and support data-driven decision-making.
+This project reflects my continuous effort to explore, learn, and apply advanced analytical techniques to solve practical problems.
